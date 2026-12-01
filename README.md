@@ -1,36 +1,62 @@
-# Optimizing-University-Waste-Collection-With-Python
-Smart Cities project focused on waste collection optimization using Python, Folium, Pandas, and Matplotlib.
-*Project Description*
-This project explores how Smart City concepts can improve waste collection within a university campus. The system uses simulated sensor data to monitor garbage bins, visualize their location on a map, and support collection planning.
+# Optimizing University Waste Collection With Python
 
-*Objective*
-The objective of this project is to identify garbage bins that require collection and provide visual tools that help optimize the collection process.
+## Project Description
 
-*System flow*
-Simulated Ultrasonic Sensor
-           ↓
-Fill Level Calculation
-           ↓
-Alert Generation
-           ↓
-Map Visualization
-           ↓
-Collection Team
+This project explores how Smart City concepts can improve waste collection within a university campus.
 
-*Libraries Used*
-Folium
+The system uses:
 
-Used to create an interactive map of the university campus and display garbage bin locations.
+- A simulated ultrasonic sensor
+- Fill-level calculations
+- Alerts
+- Interactive maps
+- Data visualization
 
-Pandas
+to support waste collection decisions.
+
+---
+
+## Objective
+
+The objective of this project is to identify garbage bins requiring collection and represent them visually on a map of the university campus.
+
+---
+
+## Libraries Used
+
+### Folium
+
+Used to create an interactive map of the university and display garbage-bin locations.
+
+### Pandas
 
 Used to organize information such as bin IDs, coordinates, and fill levels.
 
-Matplotlib
+### Matplotlib
 
 Used to visualize fill levels and identify bins requiring collection.
 
+---
 
+## Project Workflow
 
-*Future Development*
-Future versions may include real sensors, route optimization based on road networks, and mobile or web-based notifications.
+Simulated Sensor
+↓
+Fill-Level Calculation
+↓
+Alert Generation
+↓
+Map Visualization
+↓
+Collection Team
+
+---
+
+## Future Development
+
+Future versions could include:
+
+- Real HC-SR04 sensors
+- Route optimization using roads
+- Dashboard or mobile notifications
+Updated README
